@@ -9,20 +9,24 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout code
+        uses: actions/checkout@v4
 
-      - uses: actions/setup-node@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
         with:
           node-version: 18
 
+      # ---------- Backend ----------
       - name: Install backend deps
         working-directory: backend
         run: npm install
 
+      # ---------- Frontend ----------
       - name: Install frontend deps
         working-directory: frontend
         run: npm install
 
-      - - name: Build frontend
-  working-directory: frontend
-  run: CI=false npm run build
+      - name: Build frontend
+        working-directory: frontend
+        run: CI=false npm run build
