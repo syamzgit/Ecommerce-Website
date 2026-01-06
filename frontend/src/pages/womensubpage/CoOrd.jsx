@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+
 import {
   Checkbox,
   FormControlLabel,
@@ -33,7 +34,7 @@ const products = [
 ];
 
 export default function CoOrd() {
-  //const [selectedCategory, setSelectedCategory] = useState(null);
+  const [selectedCategory, setSelectedCategory] = useState(null);
   const [selectedSizes, setSelectedSizes] = useState([]);
   const [priceRange, setPriceRange] = useState([0, 5000]);
 
