@@ -9,13 +9,12 @@ import {
   Grid,
   IconButton,
   Divider,
-  Badge,
 } from "@mui/material";
 import {
   Add as AddIcon,
   Remove as RemoveIcon,
   Delete as DeleteIcon,
-  ShoppingBag as ShoppingBagIcon,
+  ShoppingBag,
 } from "@mui/icons-material";
 import { useNavigate } from "react-router-dom";
 //import Header from "./components/Header"; // Import your header component
@@ -57,10 +56,10 @@ const CartPage = () => {
     0
   );
 
-  const cartItemsCount = cartItems.reduce(
-    (sum, item) => sum + item.quantity,
-    0
-  );
+  // const cartItemsCount = cartItems.reduce(
+  //   (sum, item) => sum + item.quantity,
+  //   0
+  // );
 
   return (
     <Box sx={{ flexGrow: 1, minHeight: "100vh", backgroundColor: "#f5f5f5" }}>
